@@ -45,7 +45,7 @@ test('✕ hides the band and /usage-band brings it back', async ($, on) => {
 
   await $.command.run(RUN)
   expect((await ui.find({ type: 'Text', text: /23%/ }))?.text).toBe('23%')
-  expect(await $.command.run(RUN)).toMatchObject({ text: expect.stringContaining('tắt') })
+  expect(await $.command.run(RUN)).toMatchObject({ text: expect.stringContaining('hidden') })
   expect(await ui.find({ type: 'Text', text: /23%/ })).toBeUndefined()
   await ui.unmount()
 })

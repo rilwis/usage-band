@@ -65,3 +65,7 @@ Type this command in a shell:
 ```bash
 claude plugin uninstall usage-band@usage-band
 ```
+
+## License
+
+MIT. See [LICENSE](LICENSE).

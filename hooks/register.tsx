@@ -27,7 +27,7 @@ const k = (n: number) => (n >= 1_000_000 ? `${+(n / 1_000_000).toFixed(1)}M` : `
 
 export const register: Register = on => {
   on('session.start', async ($, e, next) => {
-    await $.command.register({ name: 'usage-band', description: 'Bật/tắt dòng usage 5h, tuần và context' })
+    await $.command.register({ name: 'usage-band', description: 'Show or hide the usage line (5h, week, context)' })
     const usage = await $.session.usage()
     await update($, limits, () => usage.rateLimits)
     await update($, context, () => usage.context)
@@ -43,7 +43,7 @@ export const register: Register = on => {
   on('command.run', { command: 'usage-band' }, async $ => {
     const hide = !(await isHidden($))
     await setHidden($, hide)
-    return { text: hide ? 'Đã tắt usage-band. Gõ /usage-band để bật lại.' : 'Đã bật usage-band.' }
+    return { text: hide ? 'usage-band is hidden. Type /usage-band to show it again.' : 'usage-band is shown.' }
   })
 
   on('ui.render', { component: 'AbovePrompt' }, async ($, e, next) => {
