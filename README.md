@@ -1,10 +1,8 @@
 # usage-band
 
-usage-band is a mod for Claude Code. It shows your Claude usage in one line above the prompt:
+usage-band is a mod for Claude Code. It shows your Claude usage in one line above the prompt.
 
-```
-5h: 23% 2h 15m   Week: 41% 3d 4h   Context: 45% 90k/200k   ✕
-```
+![usage-band shows 5h, Week and Context usage above the Claude Code prompt](assets/screenshot.webp)
 
 - `5h` is the 5-hour usage limit. The time after the percent is the time until the limit resets.
 - `Week` is the weekly usage limit. The time after the percent is the time until the limit resets.

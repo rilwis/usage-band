@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="640" viewBox="0 0 1280 640">
+  <rect width="1280" height="640" fill="#1f1e1c"/>
+  <text x="96" y="168" font-family="Helvetica Neue" font-weight="700" font-size="76" fill="#f5f1ea">usage-band</text>
+  <text x="96" y="232" font-family="Helvetica Neue" font-size="34" fill="#b8b2a7">Your Claude usage limits and context, one line above the prompt.</text>
+  <text x="96" y="276" font-family="Helvetica Neue" font-size="26" fill="#8a847a">A mod for Claude Code</text>
+
+  <g font-family="JetBrains Mono" font-size="30">
+    <text x="120" y="398">
+      <tspan fill="#d97757" font-weight="700">5h:</tspan><tspan fill="#7fb77e" font-weight="800" dx="14">23%</tspan><tspan fill="#8a847a" dx="14">2h 15m</tspan>
+      <tspan fill="#d97757" font-weight="700" dx="34">Week:</tspan><tspan fill="#e0b44c" font-weight="800" dx="14">74%</tspan><tspan fill="#8a847a" dx="14">3d 4h</tspan>
+      <tspan fill="#d97757" font-weight="700" dx="34">Context:</tspan><tspan fill="#7fb77e" font-weight="800" dx="14">45%</tspan><tspan fill="#8a847a" dx="14">90k/200k</tspan>
+    </text>
+  </g>
+  <rect x="96" y="428" width="1088" height="96" rx="18" fill="#2a2926" stroke="#4a4740" stroke-width="2"/>
+  <text x="132" y="487" font-family="Helvetica Neue" font-size="30" fill="#6f6a62">Reply to Claude…</text>
+
+  <text x="96" y="592" font-family="JetBrains Mono" font-size="24" fill="#8a847a">github.com/rilwis/usage-band</text>
+</svg>
