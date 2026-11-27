@@ -2,6 +2,8 @@
 
 usage-band is a mod for Claude Code. It shows your Claude usage in one line above the prompt.
 
+The line shows in Claude Code in a terminal and in the Code tab of the Claude desktop app. It does not show in the Chat tab of the desktop app or on claude.ai.
+
 ![usage-band shows 5h, Week and Context usage above the Claude Code prompt](assets/screenshot.webp)
 
 - `5h` is the 5-hour usage limit. The time after the percent is the time until the limit resets.
@@ -12,7 +14,7 @@ The percent is green below 70%, yellow from 70%, and red from 90%.
 
 ## Requirements
 
-- Claude Code.
+- Claude Code. The `claude` command must be available in a terminal. You need it to install usage-band, also if you use only the Code tab of the Claude desktop app. To get it, see [Claude Code setup](https://code.claude.com/docs/en/setup).
 - A Claude Pro or Max plan, for the `5h` and `Week` values. Without a plan, usage-band shows only `Context`.
 
 ## Install
@@ -29,6 +31,8 @@ The percent is green below 70%, yellow from 70%, and red from 90%.
 5. Select the user scope. Then push Enter.
 
 usage-band now runs in all your Claude Code sessions. This includes the Code tab of the Claude desktop app.
+
+Note: The Code tab of the desktop app does not accept the `/plugin` command. Install usage-band from a terminal one time. After that, the line shows in the Code tab.
 
 You can also install from a shell:
 
